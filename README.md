@@ -106,3 +106,7 @@ Multi-camp worker accommodation manager: camps in different time zones, rooms, b
 ## Illustrations
 
 All artwork is bundled locally. Licenses are in `public/illustrations/CREDITS.md`: 3dicons (CC0), unDraw (unDraw license, free for commercial use), and Open Peeps through `@dicebear/open-peeps` (CC0 artwork).
+
+## Author
+
+Built by Sinchana S Naik.
